@@ -1,0 +1,37 @@
+SEW=16 standalone datapath / functional simulation
+Icarus Verilog version 14.0 (devel) (s20260301-649-g1a663cb33-dirty)
+Icarus Verilog runtime version 14.0 (devel) (s20260301-649-g1a663cb33-dirty)
+
+5311842ff3cfbaedc83cc4cc0bddc291b48d76dd8311d8d1c8aa01bcc58c8186  vdot16_datapath.sv
+40ad322c8c2b24a7fb3f42d3f7ad1b5032ad1f2a2d99218271447d6f9d917d4f  tb_vdot16.sv
+
+$ iverilog -g2012 -Wall -s tb_vdot16 -o vdot16.vvp vdot16_datapath.sv tb_vdot16.sv
+exit_status=0 (no warnings)
+$ vvp vdot16.vvp
+CASE zero expected=0 actual=0 PASS
+CASE positive expected=204 actual=204 PASS
+CASE negative expected=-204 actual=-204 PASS
+CASE all_max_times_max expected=8589410312 actual=8589410312 PASS
+CASE all_min_times_min expected=8589934592 actual=8589934592 PASS
+CASE all_min_times_max expected=-8589672448 actual=-8589672448 PASS
+CASE all_max_times_min expected=-8589672448 actual=-8589672448 PASS
+CASE mixed_extrema expected=-131068 actual=-131068 PASS
+CASE cancellation expected=0 actual=0 PASS
+LANE_PAIRING combinations=64 PASS
+PIPELINE consecutive_edges=2 held_result=24 next_result=80 PASS
+RANDOM_STREAM seed=5e160008 vectors=1024 PASS
+RANDOM_ENABLE cycles=512 enable_combinations_seen=1111 PASS
+PASS tb_vdot16 directed=9 lane_pairs=64 cycles=1688 output_checks=3373
+tb_vdot16.sv:154: $finish called at 16880000 (1ps)
+exit_status=0
+
+NEGATIVE CONTROL: temporary copy only, signed sum narrowed from 35 to 34 bits;
+corresponding sign extension to 64 bits preserved. Same testbench and compiler flags.
+CASE zero expected=0 actual=0 PASS
+CASE positive expected=204 actual=204 PASS
+CASE negative expected=-204 actual=-204 PASS
+CASE all_max_times_max expected=8589410312 actual=8589410312 PASS
+FATAL: tb_vdot16.sv:32: cycle=10 enable1=0 enable2=1 expected=8589934592 got=-8589934592
+       Time: 95000  Scope: tb_vdot16.check_output
+exit_status=1 (expected failure)
+PASS verification: original RTL passed; 34-bit negative control rejected.

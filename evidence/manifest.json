@@ -1,6 +1,6 @@
 {
   "repo": "cie2026-vdot-team-xiangshan-vdot",
-  "generated_utc": "2026-11-07T08:18:02.393941+00:00",
+  "generated_utc": "2026-11-29T12:43:02.489298+00:00",
   "algorithm": "sha256",
   "versions": {
     "xiangshan": "16ae9ddcda54fc9a2fddffad73174cf793ac7814",
@@ -41,21 +41,33 @@
       "sha256": "372881bee4042c0fe54c005fc5aea75b8dd756b7b04e0d8fb10edbe343775771",
       "bytes": 427
     },
+    "LICENSE": {
+      "sha256": "a6489d545fde4a374cf5a5779bbea9aa757386b3616a14dd33fbb737f80d99da",
+      "bytes": 797
+    },
+    "NOTICE": {
+      "sha256": "5f666a02332edb1e3d26779857685b2155c897c998855733a95f19299add549d",
+      "bytes": 897
+    },
+    "README.md": {
+      "sha256": "8b876ec4fecc0e8e7b50a1d92b74e4aa4226ba71ae05c5cc49824a7a690314f9",
+      "bytes": 10766
+    },
     "docs/00_提交说明与文件清单.docx": {
-      "sha256": "827b0aa5c14c320686159c809a2101bf0a8c239de3447f9fbce4a42a9aa280b6",
-      "bytes": 42760
+      "sha256": "bad5ca6247a98dd22b6b9b5433b675924d13605c884864026155381ecfad51a8",
+      "bytes": 46866
     },
     "docs/00_提交说明与文件清单.pdf": {
-      "sha256": "20c470fd64b8d34916429cde520ed2419cd53860f0a24deebbece7fd17082ad1",
-      "bytes": 271275
+      "sha256": "769ee4a05a243f5f2fd6bde62fac73e998e2c2d5c68fadf3cfe34dfd4b71e42a",
+      "bytes": 463283
     },
     "docs/01_第一阶段_环境部署与hello验证.docx": {
-      "sha256": "1f6ec5403456b0862e303f69894ac22b6073ec3536f625d9c2df1fc8b6206da0",
-      "bytes": 155994
+      "sha256": "46cc4e9b02dda154c629c0b7d2d8ef7c312043971203f8019ed85ac6646f1591",
+      "bytes": 241757
     },
     "docs/01_第一阶段_环境部署与hello验证.pdf": {
-      "sha256": "4838ed3bd6eb293ba090c058122a9d5018a43895ab72c767dbfef1df5715a893",
-      "bytes": 315737
+      "sha256": "3f5db4afb1c541bd4fd29b2f1bd763283ecc71dffcb793429005e223c79ef2ef",
+      "bytes": 488473
     },
     "docs/02_第一阶段_向量加法指令执行过程.docx": {
       "sha256": "d1dad6593c7562d85cf0b615ee3228d57cf797375d0ce1b21b853c5c16ddc2b2",
@@ -66,20 +78,20 @@
       "bytes": 289502
     },
     "docs/03_第二阶段_vdot.vv设计文档.docx": {
-      "sha256": "1d32fa292b543d20ac3ca3ee4ea26f6d7b98aed0cc7c78f3988fb61ccefbde29",
-      "bytes": 223739
+      "sha256": "872aa3d837670bbad31d333cf2fffd61a1f169a9b7fa2f150596b2e5f7ef7d69",
+      "bytes": 692490
     },
     "docs/03_第二阶段_vdot.vv设计文档.pdf": {
-      "sha256": "72680b4e7bb1f24b662e4aab5afe85476fb3d9a99e889e1d64548e235a7e1af0",
-      "bytes": 386552
+      "sha256": "d945306ce66ccd02a8f246117d139844065b88ef02a239bb777303de9cf852fb",
+      "bytes": 571377
     },
     "docs/04_第二阶段_RTL实现说明.docx": {
-      "sha256": "1fb4c7a4ceb5d7d4ae8a72ff6d490d498759fc9c56731b247a856bc65f40abd4",
-      "bytes": 132722
+      "sha256": "285c1bb5be181cab39b1ad32fdc94f44ae0d1fc18cdbbbeb62d8711cb85a8d73",
+      "bytes": 133114
     },
     "docs/04_第二阶段_RTL实现说明.pdf": {
-      "sha256": "65cc7a63568e34b7ea2f0d1e0b613dde133d5685107f8c9d36e2632683bdc8cc",
-      "bytes": 279608
+      "sha256": "b265dfe40acde8e4de1f12de640877d9c0eec57786a3b3ac39564e3152f77b9b",
+      "bytes": 289797
     },
     "docs/05_第二阶段_正数负数边界测试报告.docx": {
       "sha256": "5a96e4266da8f0f06825c3cd0cb7a52789a0d1054c8e552afb4bf7f535fffefb",
@@ -98,24 +110,40 @@
       "bytes": 348569
     },
     "docs/07_第三阶段_基线与延迟加速分析.docx": {
-      "sha256": "893f3a343e8943d84f3c29c4ef34f358703d9d18888bc1dfd6f835949affa1bb",
-      "bytes": 112995
+      "sha256": "3c03efb437bfb09a20278acd0d9a4903c91e41e9b96ab706a5506ff2a6518024",
+      "bytes": 392597
     },
     "docs/07_第三阶段_基线与延迟加速分析.pdf": {
-      "sha256": "c1e242a19413c8e100ffb97e6800e350a7b3ec145387a568a9a8452b32e07213",
-      "bytes": 286325
+      "sha256": "6ef084ae6e073bf7735de41c8933c613429389b62ac262fef879aafa5def9862",
+      "bytes": 413197
     },
     "docs/08_代码仓库说明.docx": {
-      "sha256": "0377f4f51881345f75eb1e8476f1bceced458f6b30fa1e58d00d504d8db6d543",
-      "bytes": 42374
+      "sha256": "93a74202e662074e6de9181e3aba8221e9dd23a7933c7c85b5d1ec650d6efd2a",
+      "bytes": 44977
     },
     "docs/08_代码仓库说明.pdf": {
-      "sha256": "a56b3fefb59d8efd9e05f59d50d94213b05f55a6c20a5912914c8fed7f10d5f8",
-      "bytes": 220828
+      "sha256": "35a9a2297a96bb93e943ccd8249d6f4c063eb038de5691a797efa00aec89f29a",
+      "bytes": 402927
     },
     "docs/EVIDENCE.md": {
-      "sha256": "38f99b1d7d026f59cbb5f713ab6327d2b74ab4330cbb078f24a1e65230931a98",
-      "bytes": 7992
+      "sha256": "e6513abf7b1f6781ac58c725d5d0bec51c6248fe9486db7986a6787068b022f0",
+      "bytes": 9023
+    },
+    "docs/LIMITATIONS.md": {
+      "sha256": "dd18668587f74e9578c71bf62f5c876005ae69d0986093f9766f4b2b3f6b677e",
+      "bytes": 3882
+    },
+    "docs/RECORDING-SCRIPT.md": {
+      "sha256": "9db543fa89dac1d6f870b83cabd83e5e31a10f77c4fa5f37b40ad17c9a25aed1",
+      "bytes": 30308
+    },
+    "docs/REPRODUCE.md": {
+      "sha256": "56b239527df36904d47a2c28e564ca7eda5ee9a9a2da92d21f9c7e63f7cb3a15",
+      "bytes": 9214
+    },
+    "docs/SUBMISSION.md": {
+      "sha256": "ebc373fbf639387c71e82fee7c52b0d9ab4d46d2b6ae1b17b352f970912447ac",
+      "bytes": 3081
     },
     "docs/figures/fig_difftest.png": {
       "sha256": "2d00a443e8fb5d37fae651e15f1522673ed4fb95dfad768e1d5e1af7df423fa8",
@@ -169,37 +197,17 @@
       "sha256": "65e559f48ac369f69ecb5db1c71b790b4251fcbb2fd004a199558844a4092d1b",
       "bytes": 70024
     },
-    "docs/LIMITATIONS.md": {
-      "sha256": "dd18668587f74e9578c71bf62f5c876005ae69d0986093f9766f4b2b3f6b677e",
-      "bytes": 3882
-    },
-    "docs/RECORDING-SCRIPT.md": {
-      "sha256": "9db543fa89dac1d6f870b83cabd83e5e31a10f77c4fa5f37b40ad17c9a25aed1",
-      "bytes": 30308
-    },
-    "docs/REPRODUCE.md": {
-      "sha256": "dbd142e0ce0f982fc7218cacedc873b037f8b4e04d45d9cd8e57adc0bfceccc0",
-      "bytes": 5850
-    },
-    "docs/SUBMISSION.md": {
-      "sha256": "ebc373fbf639387c71e82fee7c52b0d9ab4d46d2b6ae1b17b352f970912447ac",
-      "bytes": 3081
-    },
     "docs/vdot-design-doc.md": {
       "sha256": "2437aa6964a925d01e81ebe267a00868d8f45044e511795fe8d20b5db76109ec",
       "bytes": 8826
     },
-    "docs/与队友沟通事项.docx": {
-      "sha256": "34b8f1cf259d29d732fb6abead05d3c7fccff399d89c970586ad3c20a77fcb76",
-      "bytes": 43251
-    },
-    "docs/与队友沟通事项.pdf": {
-      "sha256": "1a32ba8acc3753266e85092bb08d2a2bc8e856ebdcad95280ad5ec8390c51ca7",
-      "bytes": 245123
-    },
     "env/ENVIRONMENT.md": {
       "sha256": "b5ae025e18b3580f37551f36b1eddf2793af19a976ef987cb3900b8a32ba1a3e",
       "bytes": 1481
+    },
+    "evidence/README.md": {
+      "sha256": "57eb59c0caedc6e34f061ceddca4eef62f2595c0a4e503c533a5fa9541596214",
+      "bytes": 955
     },
     "evidence/logs/exception-regression.log": {
       "sha256": "1b11e1fe58e276acf4b2f391e71973e36ed97eff71b86531d8a5d6aeab33c41e",
@@ -244,14 +252,6 @@
     "evidence/logs/vdot-regression.log": {
       "sha256": "20876235be99589cf1ae61e0a52ac28012b6d41394d355221bfc9e4cdfc6efac",
       "bytes": 3262100
-    },
-    "evidence/manifest.json": {
-      "sha256": "72054196e226189e4ecb1a28c6cc6484b9c28e365b4ac3140da6cff510d1a7c0",
-      "bytes": 29645
-    },
-    "evidence/README.md": {
-      "sha256": "57eb59c0caedc6e34f061ceddca4eef62f2595c0a4e503c533a5fa9541596214",
-      "bytes": 955
     },
     "evidence/reports/BUILD-NOTES.md": {
       "sha256": "b256160fa07ca094637b1ca75d609dcfac04d04bddb007ada58905c8824e3990",
@@ -325,9 +325,29 @@
       "sha256": "d902dda662f2d54178c41ac37cef51aa6f840fdc767596e9349ce29addc86b26",
       "bytes": 6680
     },
-    "LICENSE": {
-      "sha256": "a6489d545fde4a374cf5a5779bbea9aa757386b3616a14dd33fbb737f80d99da",
-      "bytes": 797
+    "extensions/vdot-sew16/README.md": {
+      "sha256": "40bb54bbb7b6e7dd8e418a6037cebd95116b96505bf396ffae7bda8e659d082b",
+      "bytes": 3267
+    },
+    "extensions/vdot-sew16/tb_vdot16.sv": {
+      "sha256": "40ad322c8c2b24a7fb3f42d3f7ad1b5032ad1f2a2d99218271447d6f9d917d4f",
+      "bytes": 5870
+    },
+    "extensions/vdot-sew16/vdot16_datapath.sv": {
+      "sha256": "5311842ff3cfbaedc83cc4cc0bddc291b48d76dd8311d8d1c8aa01bcc58c8186",
+      "bytes": 1330
+    },
+    "extensions/vdot-sew16/verification.log": {
+      "sha256": "2a1a43e39f0d537f576bfdd33a0d39b2d6a74990993c94ac54eb43f2de7453a1",
+      "bytes": 1922
+    },
+    "nemu/README.md": {
+      "sha256": "73878f49a483bd013c18889a44cb2f9756b1034962f60b6c1cff5c9200ae37a1",
+      "bytes": 1000
+    },
+    "nemu/nemu-final.patch": {
+      "sha256": "66dae0ab0e1d3517f3fedea5fc2bde166fc86ca3c25905aba6233e480649bf2c",
+      "bytes": 7540
     },
     "nemu/nemu-tval.patch": {
       "sha256": "13d74dd6c73f63e288425bd12249f3961f52652222b8df518b9c63d298ffe39c",
@@ -345,17 +365,13 @@
       "sha256": "65432da3d9cbb9418481866682190416cea2bd6800c06b8b6fba18763c3edae6",
       "bytes": 5925
     },
-    "nemu/README.md": {
-      "sha256": "b5fa7acf4b08a8b9178a56ba84f0b881e6f86b837d908a70cc1200fee154a8a2",
-      "bytes": 731
+    "nemu/rebuild-verification.zip": {
+      "sha256": "4742a1198259a1bb05e3eb81d52ed07787749a35ee2e21551e683e1d192112bc",
+      "bytes": 459203
     },
-    "NOTICE": {
-      "sha256": "5f666a02332edb1e3d26779857685b2155c897c998855733a95f19299add549d",
-      "bytes": 897
-    },
-    "README.md": {
-      "sha256": "12c3c322f0ed3f5a25f85333f64230f1faedaea6ea05cb6db112319c6005ca43",
-      "bytes": 10667
+    "results/README.md": {
+      "sha256": "41cadd6588096daf0093809f7f602a402062589c2a8414df176537e7abf8c172",
+      "bytes": 1736
     },
     "results/kunminghu-v2-final/hello-team20261106.log": {
       "sha256": "7c66ac7fd1914a4bc632f5f955ac4f132c7be9144a4b5598c3ad13f38664f36a",
@@ -377,6 +393,10 @@
       "sha256": "8f7ab7ccd48d3f8134fec0ffab8207ca8e8d4474c1282579dd3cbb4783b233cf",
       "bytes": 1611
     },
+    "results/latency-comparison/SHA256SUMS.txt": {
+      "sha256": "a8a13ce2711001a6626db2f6175b1c74cfa052163863de0e0f98178b14b70148",
+      "bytes": 436
+    },
     "results/latency-comparison/baseline-latency-focused.vcd": {
       "sha256": "10e50262f507fd85107abebb7521179a18771512943d7483752c01aebe798706",
       "bytes": 17117
@@ -384,10 +404,6 @@
     "results/latency-comparison/latency-evidence.json": {
       "sha256": "f53fc27a3fbb053a30f815298aa403464297b9ad536f172849f5f8b8a6a334a7",
       "bytes": 56881
-    },
-    "results/latency-comparison/SHA256SUMS.txt": {
-      "sha256": "a8a13ce2711001a6626db2f6175b1c74cfa052163863de0e0f98178b14b70148",
-      "bytes": 436
     },
     "results/latency-comparison/vdot-latency-focused.vcd": {
       "sha256": "6328225230c56c760e35b7e0254f1abb6e5e6a97fa4cf6812f368fcbe9f165fe",
@@ -449,10 +465,6 @@
       "sha256": "79e25e209507575c49da8b683c09bb3e26b7ccca3a4df8c1c1e4b6fccb2ee7d5",
       "bytes": 10194
     },
-    "results/README.md": {
-      "sha256": "41cadd6588096daf0093809f7f602a402062589c2a8414df176537e7abf8c172",
-      "bytes": 1736
-    },
     "results/t2-mtval-probe/exit.txt": {
       "sha256": "4396d169ffd1ed0144e355c804b279b1eeb5f8352d764d547795125dc2792132",
       "bytes": 1251
@@ -485,6 +497,10 @@
       "sha256": "a29d9e41a8614b56bf9f783d7258acc39a8c221d68c740a2e890c821958ca445",
       "bytes": 3578
     },
+    "results/t5-nemu-fixed-regressions/SHA256SUMS.txt": {
+      "sha256": "187e22c5f4ee97711de1abc94c7427bd95ae0c8355313884a4c08bace0837d75",
+      "bytes": 612
+    },
     "results/t5-nemu-fixed-regressions/build-ab-binaries.sh": {
       "sha256": "0babc8034f8013e5c8ac344f8848fd999bde4b345eb827f7922f2f738395f7fb",
       "bytes": 806
@@ -504,10 +520,6 @@
     "results/t5-nemu-fixed-regressions/sew16-diff-test.bin": {
       "sha256": "72e0e69acf2c8c99e242468ccc647a4b6c8d1334575e5a068ab7de2ba15702bc",
       "bytes": 258
-    },
-    "results/t5-nemu-fixed-regressions/SHA256SUMS.txt": {
-      "sha256": "187e22c5f4ee97711de1abc94c7427bd95ae0c8355313884a4c08bace0837d75",
-      "bytes": 612
     },
     "results/t5-nemu-fixed-regressions/vl0-diff-new-so.log": {
       "sha256": "294325a2217b375dadc3ae1f02fa65439f6738f23344f5b33f392f8cbc713fc0",
@@ -589,6 +601,14 @@
       "sha256": "498df18b9c8e2fff3b2ce99ba2aba15796f8b6807b27f56ff5adcef82159abbf",
       "bytes": 541
     },
+    "software/Makefile": {
+      "sha256": "f25ce7a12515d4ad136155c7a1064b9bb2f20980b4de87a55ef707c020cdbb2f",
+      "bytes": 4541
+    },
+    "software/README.md": {
+      "sha256": "5a9012089105005689a4fa03baf706d459888c3f00b1ac85de184f54e4087069",
+      "bytes": 2794
+    },
     "software/backtoback_kernel.S": {
       "sha256": "3a01b87854e69d1ae0ca1d11ad46fbd4bbee7508bb7a944ff69c366db909f19b",
       "bytes": 1099
@@ -649,10 +669,6 @@
       "sha256": "6f65583d7655164a9fc314e1a10b6445289e3278b12d0d61e93a1b9d075fa732",
       "bytes": 2585
     },
-    "software/Makefile": {
-      "sha256": "f25ce7a12515d4ad136155c7a1064b9bb2f20980b4de87a55ef707c020cdbb2f",
-      "bytes": 4541
-    },
     "software/mtval_check.S": {
       "sha256": "b62bd28743ca8a52a8666acae56caa998bfa1391bb437357bfe2d1a3f363182c",
       "bytes": 3255
@@ -664,10 +680,6 @@
     "software/perf_main.c": {
       "sha256": "0580586af9c26e189d5395b011104957a640c9894f43261b7b27425cb05eb87b",
       "bytes": 2116
-    },
-    "software/README.md": {
-      "sha256": "5a9012089105005689a4fa03baf706d459888c3f00b1ac85de184f54e4087069",
-      "bytes": 2794
     },
     "software/reference.py": {
       "sha256": "8e50b954d354dca76ce7e438dec3649ec06f1ff8de14467303f8eb5dd6765373",
@@ -693,13 +705,13 @@
       "sha256": "22309da6a619e23d700355fde8f75272b21face3f798d3021acd527141795650",
       "bytes": 665
     },
-    "submission/my_submission.txt": {
-      "sha256": "97013185d52e41bfd2b4a4e372e3be85c9e00b97828417dccaec99534a6053c3",
-      "bytes": 575
-    },
     "submission/PR_TEMPLATE.md": {
       "sha256": "a38474ea5dc8ec4444d3c80c074aa986770839d0db7429f7c473bfb465c0b9e0",
       "bytes": 1103
+    },
+    "submission/README.md": {
+      "sha256": "6ae936a1ff4a4e6589c03806efdb138ae1b66971778abab6cdb2890ac2c64e5d",
+      "bytes": 520
     },
     "submission/SUBMIT_GUIDE.md": {
       "sha256": "5e67e5f70d26e8956cbed5cd56408a1de9d0e003cbb180169160f382429277d8",
@@ -716,6 +728,10 @@
     "tests/test_reference.py": {
       "sha256": "1f5bf46262bf0f90f94afa1813f3cb182f40b4b8cb32b92c380ce75f041753b0",
       "bytes": 808
+    },
+    "tools/README.md": {
+      "sha256": "08e94bd9487a00c69b28bca323d04959209084f54f9f47e69ef83154cba279fc",
+      "bytes": 1169
     },
     "tools/build_integration.py": {
       "sha256": "a98e026e4537c5f0e43d8f0f8a8959abc563a033b046b8bfff14c1973a4a1b26",
@@ -741,10 +757,6 @@
       "sha256": "c4f2b3ae5765e06d2b5f02de5a17107ca64b9a28a5b74b3f85c5c60a13b1bd7b",
       "bytes": 1675
     },
-    "tools/README.md": {
-      "sha256": "08e94bd9487a00c69b28bca323d04959209084f54f9f47e69ef83154cba279fc",
-      "bytes": 1169
-    },
     "tools/record_prepare.sh": {
       "sha256": "b0b392d6936223460952143dc1e9a9cae6d4c742853026f275ae6544e094a443",
       "bytes": 8795
@@ -761,5 +773,6 @@
       "sha256": "53064fa465c97322684dc5c3bc4123f349a62023ee1956dd69393eea7cf89e17",
       "bytes": 2399
     }
-  }
+  },
+  "manifest_scope": "All packaged repository files except evidence/manifest.json itself."
 }

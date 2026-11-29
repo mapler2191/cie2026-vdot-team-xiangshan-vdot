@@ -102,7 +102,7 @@ vdot 复用香山既有向量译码、重命名、分派、发射、ROB、写回
 export JAVA_HOME=/opt/graalvm-jdk-21
 export PATH=$JAVA_HOME/bin:/usr/local/llvm/bin:$PATH
 export NOOP_HOME=$HOME/risv/xs-env/XiangShan
-export NEMU_HOME=$HOME/risv/xs-env/NEMU
+export NEMU_HOME=$HOME/risv/nemu-rebuild/NEMU
 ```
 
 版本固定：
@@ -114,21 +114,26 @@ export NEMU_HOME=$HOME/risv/xs-env/NEMU
 
 ### 5.2 应用补丁
 
+在参赛仓库根目录设置 `REPO`，按[复现指南第 2 节](docs/REPRODUCE.md)将 NEMU 固定提交检出到独立目录。
+
 ```bash
-cd $NOOP_HOME
-git apply /path/to/rtl/xiangshan/xiangshan-vdot-complete.patch
+export REPO="$(pwd -P)"
+cd "$NOOP_HOME"
+git apply "$REPO/rtl/xiangshan/xiangshan-vdot-complete.patch"
 
 cd $NEMU_HOME
-git apply /path/to/nemu/nemu-tval.patch
+git apply --check "$REPO/nemu/nemu-final.patch"
+git apply "$REPO/nemu/nemu-final.patch"
 ```
 
-> `nemu-tval.patch` 是 mtval 分阶段修复：SEW/LMUL/vstart 在译码阶段保留指令字，VL 类在执行阶段置 0。`nemu-vdot-validated.patch` / `nemu-vdot-clean.patch` 是早期版本，不含这个修复，不能拿它们证明 8 种非法配置的 mtval 对齐。
+> [完整 NEMU 补丁](nemu/nemu-final.patch) 应用于指定干净基线。交付配置、三项 a0 回归和两类 mtval 检查见[复现指南第 3 至 7 节](docs/REPRODUCE.md)。
 
 ### 5.3 构建
 
 ```bash
 cd $NEMU_HOME
-make riscv64-xs-ref_defconfig
+cp "$REPO/nemu/nemu.config" configs/cie-vdot_defconfig
+make cie-vdot_defconfig
 make -j$(nproc)
 
 cd $NOOP_HOME
@@ -137,21 +142,11 @@ make emu CONFIG=KunminghuV2MinimalConfig JVM_XMX=12G EMU_THREADS=2 -j2
 
 ### 5.4 编译软件
 
-```bash
-cd software
-make all hello vadd exception-check perf perf-reverse vdot-wave
-```
+在参赛仓库的 `software/` 目录运行 `make a0-check` 生成三支回归镜像。完整命令见[复现指南第 6 节](docs/REPRODUCE.md)。
 
 ### 5.5 跑回归
 
-```bash
-cd $NOOP_HOME
-for t in vdot vadd exception-check hello; do
-  ./build/emu -i $HOME/risv/project/software/build/$t.bin \
-    --diff $NEMU_HOME/build/riscv64-nemu-interpreter-so \
-    -F $HOME/risv/artifacts/boot-minimal.bin
-done
-```
+使用新编译的参考库执行[五项验证](docs/REPRODUCE.md)，核对三项 a0 回归与两类 `mtval`。
 
 ### 5.6 本机 RTL 单元测试
 

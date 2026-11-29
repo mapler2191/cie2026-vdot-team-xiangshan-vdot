@@ -30,6 +30,7 @@
 | `rtl/xiangshan/Vdot8Datapath.scala` | 992 | `48ff0565925fd4e2341c2708005263563039dfc8d50751fdb7446bb0ad6fca6c` |
 | `rtl/xiangshan/xiangshan-vdot-complete.patch` | 6,317 | `fc3d5f5578700fc54ea990c366028683fac94782ccd798c1c1b24b99b5c7b626` |
 | `rtl/standalone/vdot8.sv` | 1,751 | `1270d307e623613eed3c47931c9bfae52e078d43fc7220b1fbb08f16eb414e80` |
+| [nemu/nemu-final.patch](../nemu/nemu-final.patch)（完整补丁） | 7,540 | `66dae0ab0e1d3517f3fedea5fc2bde166fc86ca3c25905aba6233e480649bf2c` |
 | `nemu/nemu-vdot-validated.patch` | 6,871 | `62af225459b3eaf80b10f5cc51bdecdd77f73e5d400deffc4b0503d40a54e506` |
 | `nemu/nemu-vdot-clean.patch`（早期版本，不含 mtval 分阶段修复） | 2,674 | `c79303bb8a19832b624562516f0d4a0387614a28c21282736846f61a136d452d` |
 | `nemu/nemu.config` | 5,925 | `65432da3d9cbb9418481866682190416cea2bd6800c06b8b6fba18763c3edae6` |
@@ -64,13 +65,22 @@
 | `evidence/reports/version-info.txt` | `8f7ab7ccd48d3f8134fec0ffab8207ca8e8d4474c1282579dd3cbb4783b233cf` |
 | `evidence/reports/BUILD-NOTES.md` | `b256160fa07ca094637b1ca75d609dcfac04d04bddb007ada58905c8824e3990` |
 
-`version-info.txt` 记录的是**交付版**（2026-11-06 更新）；2026-10-31 首次构建的原样记录见 `evidence/reports/version-info-2026-10-31-initial.txt`。当前内容：
+冻结交付版的版本记录更新于 2026-11-06。
 
 - XiangShan `16ae9ddcda54fc9a2fddffad73174cf793ac7814`
 - NEMU `a48a11f208ff81ad765591d83271d1b339fb3861`
-- emu SHA256 `755c80de1eebdd3fad8a20f22838382ace8981554f85e869e7e6333f5ee1bfd3`
-- NEMU .so SHA256 `2019d71776cf3457d6c65b62d5289a2324cce55eac819d31abe5642e75af5fad`
+- emu（`KunminghuV2MinimalConfig`）SHA256 `755c80de1eebdd3fad8a20f22838382ace8981554f85e869e7e6333f5ee1bfd3`
 - flash SHA256 `fea548655a8b6eecacace83e2f4380a18b8aa83bce964c8aae4cffbe2f5a9724`
+
+下表列出 NEMU 参考库在各次构建记录中的 SHA256。
+
+| 参考库 | SHA256 | 核验位置 |
+|---|---|---|
+| 首次构建库（2026-10-31） | `2019d71776cf3457d6c65b62d5289a2324cce55eac819d31abe5642e75af5fad` | [首次构建记录](../evidence/reports/version-info-2026-10-31-initial.txt) 中的 `riscv64-nemu-interpreter-so` 行 |
+| 冻结交付库 | `740e921394525629ca316336637a951046d59d35f5752ccce2e5d380cdd5e174` | [交付版本记录](../evidence/reports/version-info.txt) 中的 `build/riscv64-nemu-interpreter-so` 行 |
+| 独立重建库 | `e680339fe3104a45187dff520ee2301fcbd90afa4e3303c6dbef9bda50fa604f` | [重建验证包](../nemu/rebuild-verification.zip) 内 `manifest.json` 的 `new_library` 字段 |
+
+冻结交付库与独立重建库的 SHA256 不同。现有记录尚未确定造成字节差异的具体原因。使用 `nemu-final.patch` 在指定基线上构建的参考库完成了五项 difftest 检查，退出状态均为 0。交付版本以冻结库为准。[构建步骤与逐项结果](REPRODUCE.md)
 
 ## 6. 性能 ELF/反汇编
 
@@ -90,7 +100,7 @@
 - **计算路径 12×** → `results/latency-comparison/latency-evidence.json`
 - **波形** → `evidence/waves/*.fst` + `evidence/reports/*wave-evidence.json`
 - **版本** → `evidence/reports/version-info.txt`
-- **代码** → `rtl/xiangshan/xiangshan-vdot-complete.patch` + `nemu/nemu-tval.patch`（含 mtval 分阶段修复）
+- **代码** → `rtl/xiangshan/xiangshan-vdot-complete.patch` + [nemu/nemu-final.patch](../nemu/nemu-final.patch)（含 mtval 分阶段修复）
 
 ## 8. 最终证据（`results/`）
 
